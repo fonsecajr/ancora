@@ -1,0 +1,5 @@
+target/
+dist/
+debug.log
+Cargo.lock.bak
+EXPORT/_diario/
