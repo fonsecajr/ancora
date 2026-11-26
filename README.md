@@ -15,6 +15,12 @@ Ancora is an independent project. Microsoft PowerToys is a separate project.
 
 Ancora is available at no charge. The portable build runs directly from the extracted folder. Settings are stored locally under `%APPDATA%\Ancora`.
 
+## Screenshots
+
+![Ancora Rules and settings with window values redacted](assets/rules-and-settings.png)
+
+![Ancora tray menu](assets/tray-menu.png)
+
 ## How anchoring behaves
 
 - **Browser windows.** Tabs stay together when you switch between them. Detach a tab to give it its own window and anchor it separately.
